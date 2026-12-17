@@ -4,7 +4,7 @@ import type { Skill } from './schemas.ts';
 export type PlannedTask = { id: string; title: string; dependsOn: string[]; role: Skill; input?: unknown };
 
 /** The labelled sample goal. The page starts it in one action. */
-export const SAMPLE_GOAL = 'Make short-video scripts and a posting schedule for a sari-sari store in Quezon City this week.';
+export const SAMPLE_GOAL = "Make short-video scripts and a posting schedule for a Quezon City animal shelter's adoption drive this week.";
 
 /**
  * Goal → task graph. First version: the fixed traffic-studio template for every goal.
